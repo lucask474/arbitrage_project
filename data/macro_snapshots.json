@@ -1,0 +1,82 @@
+{
+  "BRA": [
+    {
+      "timestamp": "2026-03-05T23:29:22.256706",
+      "juros": 15.0,
+      "inflacao_12m": 2.56,
+      "juro_real": 12.44,
+      "confianca": 0.8
+    },
+    {
+      "timestamp": "2026-03-06T09:22:23.207495",
+      "juros": 15.0,
+      "inflacao_12m": 2.56,
+      "juro_real": 12.44,
+      "confianca": 0.8
+    }
+  ],
+  "USA": [
+    {
+      "timestamp": "2026-03-05T23:29:22.886610",
+      "juros": 3.64,
+      "inflacao_12m": 2.83,
+      "juro_real": 0.81,
+      "confianca": 0.98
+    },
+    {
+      "timestamp": "2026-03-06T09:22:23.954683",
+      "juros": 3.64,
+      "inflacao_12m": 2.83,
+      "juro_real": 0.81,
+      "confianca": 0.98
+    }
+  ],
+  "JPN": [
+    {
+      "timestamp": "2026-03-05T23:29:23.474253",
+      "juros": 0.73,
+      "inflacao_12m": -0.4,
+      "juro_real": 1.13,
+      "confianca": 0.92
+    },
+    {
+      "timestamp": "2026-03-06T09:22:24.494826",
+      "juros": 0.73,
+      "inflacao_12m": -0.4,
+      "juro_real": 1.13,
+      "confianca": 0.92
+    }
+  ],
+  "TUR": [
+    {
+      "timestamp": "2026-03-05T23:29:24.130702",
+      "juros": 36.5,
+      "inflacao_12m": 37.86,
+      "juro_real": -1.36,
+      "confianca": 0.9
+    },
+    {
+      "timestamp": "2026-03-06T09:22:25.084897",
+      "juros": 36.5,
+      "inflacao_12m": 37.86,
+      "juro_real": -1.36,
+      "confianca": 0.9
+    }
+  ],
+  "MEX": [
+    {
+      "timestamp": "2026-03-05T23:29:24.674849",
+      "juros": 5.63,
+      "inflacao_12m": 5.57,
+      "juro_real": 0.06,
+      "confianca": 0.9
+    },
+    {
+      "timestamp": "2026-03-06T09:22:25.698343",
+      "juros": 5.63,
+      "inflacao_12m": 5.57,
+      "juro_real": 0.06,
+      "confianca": 0.9
+    }
+  ]
+}

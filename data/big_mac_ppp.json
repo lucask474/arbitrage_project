@@ -1,0 +1,11 @@
+{
+  "metadata": {
+    "reference_date": "2026-03-05",
+    "source": "The Economist - Big Mac Index (referência didática)",
+    "notes": "Dataset educacional versionado para comparação PPC"
+  },
+  "prices_usd": {
+    "brasil": 4.80,
+    "eua": 5.69
+  }
+}
