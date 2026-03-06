@@ -30,7 +30,7 @@ HTML_CACHE_TTL_MINUTES = 60
 
 # Security: Whitelist valid countries and sections
 VALID_COUNTRIES = {"BRA", "USA", "JPN", "TUR", "MEX"}
-VALID_SECTIONS = {"cenariomacroeconomico", "arbitragem_dinamica", "carteira_recomendada"}
+VALID_SECTIONS = {"cenariomacroeconomico", "papelnaeconomiamundial", "riscopais", "cambio", "noticias"}
 
 # Simple rate limiting (requests per IP per minute)
 request_counts = {}
@@ -152,8 +152,9 @@ def section_endpoint(section: str, country_slug: str):
     Errors are logged in detail but returned as generic messages to clients.
     """
     try:
-        # Input validation against whitelist
-        if country_slug.upper() not in VALID_COUNTRIES:
+        # Input validation against whitelist (country can be any alias, section must match)
+        valid_countries = {"brasil", "eua", "japao", "turquia", "mexico"}
+        if country_slug.lower() not in valid_countries:
             logger.warning(f"Invalid country requested: {country_slug}")
             return jsonify({"error": "País não encontrado"}), 400
         
